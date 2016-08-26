@@ -7,3 +7,5 @@ In character classes, characters that must be escaped to be used literally are `
 * Unescaped `]` can be used literally when it is placed at the very beginning of a class.
 * Unescaped `^` can be used literally when it is not placed at the beginning of a class.
 * Unescaped `-` can be used literally when it is placed at the beginning or end of a class.
+
+Under extended mode, `#` becomes a metacharacter denoting the start of a comment, so it must be escaped to be used literally.
