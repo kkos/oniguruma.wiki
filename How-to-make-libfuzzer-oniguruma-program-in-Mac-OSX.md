@@ -21,5 +21,5 @@ zer.a -o libfuzzer-onig -fsanitize-coverage=edge -fsanitize=address
 $ mkdir in
 $ ./libfuzzer-onig in
 $ mkdir	inXXX
-$ ./libfuzzer-onig -timeout=20 -max_len=XXX inXXX
+$ ./libfuzzer-onig -timeout=20 -rss_limit_mb=4000 -max_len=XXX inXXX
 ```
