@@ -8,14 +8,14 @@ $ mv libFuzzer.a oniguruma
 
 $ cd oniguruma
 $ make clean
-$ ./configure CC=/usr/local/opt/llvm/bin/clang CFLAGS="-fsanitize-coverage=edge\
+$ ./configure CC=/usr/local/opt/llvm/bin/clang CFLAGS="-g -fsanitize-coverage=edge\
  -fsanitize=address" LDFLAGS="-fsanitize-coverage=edge -fsanitize=address -L/us\
 r/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib"
 
 $ make
 
 $ mv (where)/libfuzzer-onig.cpp .
-$ /usr/local/opt/llvm/bin/clang++ libfuzzer-onig.cpp src/.libs/libonig.a libFuz\
+$ /usr/local/opt/llvm/bin/clang++ -g libfuzzer-onig.cpp src/.libs/libonig.a libFuz\
 zer.a -o libfuzzer-onig -fsanitize-coverage=edge -fsanitize=address
 
 $ mkdir in
