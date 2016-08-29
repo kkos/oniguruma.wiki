@@ -14,7 +14,7 @@ r/local/opt/llvm/lib -Wl,-rpath,/usr/local/opt/llvm/lib"
 
 $ make
 
-$ mv (where)/libfuzzer-onig.cpp .
+$ mv contributed/libfuzzer-onig.cpp .
 $ /usr/local/opt/llvm/bin/clang++ -g libfuzzer-onig.cpp src/.libs/libonig.a libFuz\
 zer.a -o libfuzzer-onig -fsanitize-coverage=edge -fsanitize=address
 
