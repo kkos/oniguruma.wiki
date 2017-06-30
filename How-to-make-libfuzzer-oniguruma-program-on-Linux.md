@@ -3,7 +3,7 @@
 ## Install fuzzer library
 ```
 $ cd build/lib
-$ sudo cp libLLVMFuzzerNoMain.a /usr/local/lib
+$ sudo cp libLLVMFuzzerNoMain.a /usr/local/lib/libLLVMFuzzer.a
 $ sudo cp libLLVMFuzzer.a /usr/local/lib/libLLVMFuzzerMain.a
 ```
 
