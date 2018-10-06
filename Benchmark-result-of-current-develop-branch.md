@@ -1,5 +1,6 @@
 Version 6.9.0 vs. current develop branch (commit 274ec40fc616a0af6d4230662d9d9a499dc05eb7)
 
+Encoding: UTF-8 (*text file is ASCII)
 ```
 Current develop branch
 [benchmark]$ ./bench
